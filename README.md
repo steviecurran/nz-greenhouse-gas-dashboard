@@ -11,7 +11,7 @@ This project analyses greenhouse gas emissions data published by [Stats NZ](http
 
 ## Data Processing
 
-The raw dataset required careful cleaning before analysis: overlapping sector categories and duplicate reporting of CO2 alongside CO2-equivalent figures created a risk of double-counting emissions. This was identified and resolved as part of the data preparation pipeline before any analysis was performed.
+The raw dataset required careful cleaning before analysis: overlapping sector categories and duplicate reporting of CO<sub>2</sub> alongside CO<sub>2</sub> -equivalent figures created a risk of double-counting emissions. This was identified and resolved as part of the data preparation pipeline before any analysis was performed.
 
 ## Key Insights
 
